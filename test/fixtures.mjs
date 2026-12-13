@@ -1,0 +1,16 @@
+export const calendar = {
+  CalendarId: '101',
+  Date: '2026-02-13T13:30:00',
+  DateSpan: '0',
+  LastUpdate: '2026-02-12T12:15:00',
+  Country: 'United States',
+  Category: 'Core Inflation Rate MoM',
+  ReferenceDate: '2026-01-31T00:00:00',
+  Ticker: 'USACIRM',
+  Unit: '%',
+  Actual: '',
+  Forecast: '0.2%',
+  TEForecast: '0.5%',
+  Previous: '0.1%',
+  Revised: '0.0%',
+};
